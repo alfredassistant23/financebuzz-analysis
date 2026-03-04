@@ -1,0 +1,8 @@
+{
+  "name": "financebuzz-analysis",
+  "version": "1.0.0",
+  "description": "Finance Buzz competitor analysis for GreenSprout",
+  "scripts": {
+    "dev": "python3 -m http.server 3000"
+  }
+}
